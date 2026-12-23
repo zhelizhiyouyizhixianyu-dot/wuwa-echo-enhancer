@@ -1,0 +1,11 @@
+PySide6>=6.7.0
+onnxocr-ppocrv6>=0.0.1
+openvino>=2024.0.0
+OpenCC>=1.1.7
+opencv-python>=4.9.0
+numpy>=1.26.0
+pillow>=10.0.0
+pynput>=1.7.6
+psutil>=5.9.0
+pywin32>=306
+pyinstaller>=6.0.0

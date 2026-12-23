@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller build outputs & large binaries
+build/
+dist/
+*.exe
+
+# Runtime generated files
+cache/
+logs/
+screenshots/
+configs/
+
+# IDE / OS
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
