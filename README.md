@@ -1,6 +1,7 @@
-> **声明：本 `README.md` 文档由 Gemini 生成。**
+> **声明：本应用完全由 Gemini 修改生成。**
+> **本 `README.md` 文档由 Gemini 生成。**
 
-# OK-WW 鸣潮批量强化声骸（独立前台版）
+# 鸣潮批量强化声骸助手（WuWa Echo Enhancer，独立前台版）
 
 本项目参考 [ok-wuthering-waves (ok-ww)](https://github.com/ok-oldking/ok-wuthering-waves) 的批量强化声骸模块拆分重构而成，**完全移除了对 `ok-script` 框架的依赖**，改写为基于 `PySide6 + onnxocr + OpenCV + Win32 SendInput` 的轻量级独立前台自动化工具，支持直接打包为单文件 `.exe` 运行。
 
@@ -122,5 +123,5 @@ pyinstaller --noconfirm OK-WW-Echo-Enhancer.spec
 
 ## 免责声明与参考致谢
 
-- 核心强化流程参考自开源项目 [ok-wuthering-waves (ok-ww)](https://github.com/ok-oldking/ok-wuthering-waves) 的 `EnhanceEchoTask` 模块。
+- 核心强化流程参考自开源项目 [ok-wuthering-waves (ok-ww)](https://github.com/ok-oldking/ok-wuthering-waves) 的 `EnhanceEchoTask` 模块，原始窗口/识别/任务架构思路参考自 [ok-script](https://github.com/ok-oldking/ok-script)。
 - 本工具仅用于个人学习 Python 计算机视觉、UI 自动化与动态规划算法研究，请勿用于任何商业或盈利用途；使用自动化脚本可能存在游戏账号风险，请自行评估后使用。
